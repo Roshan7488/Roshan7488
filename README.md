@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Roshan Kumar 
 
-<!--
-**Roshan7488/Roshan7488** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech Computer Science student specializing in AI & ML, interested in Software Development.
 
-Here are some ideas to get you started:
+### About Me
+-  Interested in Software Development and Backend Engineering
+-  Working with Java and Data Structures & Algorithms
+-  Practicing problem-solving through LeetCode
+-  Learning by building real-world projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+**Languages:** Java, JavaScript, Python, HTML, CSS
+
+**Backend:** Node.js, Express.js, REST APIs
+
+**Database:** MongoDB, MySQL
+
+**Tools:** Git, GitHub, VS Code
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/roshankumar7488
+- GitHub: https://github.com/Roshan7488
